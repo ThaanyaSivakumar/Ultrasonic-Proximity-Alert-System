@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "author": "thaanya Sivakumar",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": -133.8, "left": 354.6, "attrs": {} },
+    {
+      "type": "wokwi-led",
+      "id": "led1",
+      "top": -320.4,
+      "left": 704.6,
+      "attrs": { "color": "red" }
+    },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": -208.8,
+      "left": 798.6,
+      "attrs": { "volume": "0.1" }
+    },
+    { "type": "wokwi-hc-sr04", "id": "ultrasonic1", "top": -305.7, "left": 379.9, "attrs": {} }
+  ],
+  "connections": [
+    [ "led1:A", "uno:6", "green", [ "v96", "h-182.4" ] ],
+    [
+      "led1:C",
+      "uno:GND.3",
+      "green",
+      [ "v38.4", "h-66.8", "v-9.6", "h-9.6", "v-96", "h115.2", "v451.2", "h-220.8" ]
+    ],
+    [ "bz1:1", "uno:5", "green", [ "v-19.2", "h-201.6" ] ],
+    [ "bz1:2", "uno:GND.1", "green", [ "v326.4", "h-538", "v-355.2", "h163.2" ] ],
+    [ "ultrasonic1:TRIG", "uno:9", "green", [ "v38.4", "h57.2", "v38.4" ] ],
+    [ "ultrasonic1:ECHO", "uno:10", "green", [ "v19.2", "h28" ] ],
+    [
+      "ultrasonic1:GND",
+      "uno:GND.2",
+      "black",
+      [ "v9.6", "h200.4", "v316.8", "h-153.6", "v-38.4", "h-9.6" ]
+    ],
+    [ "ultrasonic1:VCC", "uno:5V", "red", [ "v48", "h-230.4", "v268.8", "h288" ] ]
+  ],
+  "dependencies": {}
+}
